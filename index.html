@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Carlos Capilla · Desarrollador de Videojuegos</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+            rel="stylesheet"
+        />
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+
+<!-- Barra superior -->
+    <header class="navbar">
+        <span class="brand" data-i18n="brand">CC / Portafolio</span>
+        <nav class="nav-links">
+            <a href="#about" data-i18n="about">Inicio</a>
+            <a href="#projects" data-i18n="projects">Proyectos</a>
+            <a href="#contact" data-i18n="contact">Sobre mí</a>
+            <a href="#contact" data-i18n="contact">Contacto</a>
+        </nav>
+        <div class="lan switch">
+            <button id="es" class="active">ES</button>
+            <button id="en">EN</button>
+        </div>
+    </header>
+
+    <!-- Hero -->
+  <section id="inicio" class="hero">
+    <p class="eyebrow" data-i18n="eyebrow">DESARROLLO / DISEÑO DE VIDEOJUEGOS</p>
+    <h1>CARLOS CAPILLA</h1>
+    <h2 data-i18n="role">Desarrollador de videojuegos</h2>
+    <p data-i18n="bio_short">
+      Diseño y desarrollo experiencias interactivas, desde mecánicas de gameplay hasta prototipos jugables.
+    </p>
+    <div class="hero-actions">
+      <a href="#proyectos" class="btn btn-primary" data-i18n="btn_work">Explorar proyectos</a>
+      <a href="#sobre-mi" class="btn btn-outline" data-i18n="btn_about">Sobre mí</a>
+    </div>
+  </section>
+
+  <!-- Cuadrícula de proyectos (01) -->
+  <section id="proyectos" class="section">
+    <p class="eyebrow" data-i18n="sec_work">01 / PROYECTOS SELECCIONADOS</p>
+    <h3 data-i18n="work_title">De ideas a experiencias.</h3>
+    <div class="projects-grid">
+      <article class="card">
+        <div class="card-media">01</div>
+        <span class="tag">Unity</span>
+        <h4>TerraMagic</h4>
+        <p class="meta">Gameplay Design · Programación · Sistemas de combate</p>
+        <p data-i18n="p1_desc">Diseño de gameplay y programación centrados en sistemas de combate.</p>
+      </article>
+      <!-- Duplica <article class="card"> para 02 SpaceLand, 03 Horror Puzzle, 04 Game Jam's y 05 Freelance -->
+    </div>
+  </section>
+
+ <!-- Sobre mí -->
+  <section id="sobre-mi" class="section">
+    <p class="eyebrow" data-i18n="sec_about">02 / SOBRE MÍ</p>
+    <h3 data-i18n="about_title">Un desarrollador apasionado por la creación de experiencias interactivas.</h3>
+    <p data-i18n="about_desc">
+      Profesional con formación en desarrollo de proyectos tecnológicos y experiencia práctica en trabajo en equipo, 
+      resolución de problemas y atención a las necesidades de clientes y usuarios. 
+      Adaptable a distintas herramientas, procesos y entornos de trabajo; con gusto por brindar un servicio cercano y proactivo
+    </p>
+  </section>
+
+  <!-- Habilidades -->  
+    <section id="habilidades" class="section">
+        <p class="eyebrow" data-i18n="sec_skills">03 / HABILIDADES</p>
+        <h3 data-i18n="skills_title">Las herramientas detras de las experiencias</h3>
+        <div class="skills-grid">
+        <div class="skill">
+            <h4>Game Design</h4>
+            <p data-i18n="skill_gameplay">Gameplay Mechanics · Level Design · Puzzle Design · Game Systems · Prototyping</p>
+        </div>
+        <div class="skill">
+            <h4>Programación</h4>
+            <p data-i18n="skill_programming">Unity · Unreal Engine · Godot · C# · Blueprints · Documentación Técnica · Html/Js/Css</Html></p>
+        </div>
+        <div class="skill">
+            <h4>Herramientas</h4>
+            <p data-i18n="skill_level_design">Git · Trello · Jira · Google Sheets · Office · Canva</p>
+        </div>
+        <!-- Agrega más habilidades según sea necesario -->
+        </div>
+
+  <!-- Contacto -->
+    <section id="contacto" class="section">
+        <p class="eyebrow" data-i18n="sec_contact">04 / CONTACTO</p>
+        <h3 data-i18n="contact_title">Hagamos algo que se pueda jugar.</h3>
+        <p data-i18n="contact_desc">¿Tienes un proyecto en mente? Hablemos.</p>
+        <a href="mailto:, Linkedin y GitHud" class="btn btn-primary" data-i18n="contact_btn">Contactar</a>
+    </section>
+
+
+    <section id="footer" class="section">
+        <p>&copy; Carlos Capilla · Desarrollador de Videojuegos · ByCharlyBoy.</p>
+  <script src="script.js"></script>
+
+</body>
+</html>
