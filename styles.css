@@ -58,8 +58,20 @@ a {
 }
 
 .narrow {
-  max-width: 780px;
+  width: min(1120px, 100% - 2.5rem);
+  max-width: 1120px;
+  margin-inline: auto;
+  text-align: left;
+}
+
+#sobre-mi .body-lg,
+#contacto .section-subtitle {
+  max-width: 68ch;
   margin-inline: 0;
+}
+
+#contacto .hero-actions {
+justify-content: flex-start;
 }
 
 /* Fuentes monoespaciadas */
@@ -192,11 +204,12 @@ a {
 }
 
 .hero h1 {
-  font-size: clamp(2.8rem, 8.5vw, 6.2rem);
+  font-size: clamp(2.4rem, 10vw, 7.5rem);
   font-weight: 700;
-  letter-spacing: -0.03em;
-  line-height: 0.98;
+  letter-spacing: -0.035em;
+  line-height: 0.95;
   margin-bottom: 0.75rem;
+  max-width: 100%;
 }
 
 .hero h2 {
@@ -399,6 +412,7 @@ a {
   color: var(--muted);
   font-size: 0.8rem;
   font-family: var(--font-mono);
+  text-align: center;
 }
 
 /* Responsive */
