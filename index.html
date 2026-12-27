@@ -14,33 +14,39 @@
     </head>
     <body>
 
-<!-- Barra superior -->
+<!-- Barra superior - Intro -->
     <header class="navbar">
-        <span class="brand" data-i18n="brand">CC / Portafolio</span>
-        <nav class="nav-links">
-            <a href="#about" data-i18n="about">Inicio</a>
-            <a href="#projects" data-i18n="projects">Proyectos</a>
-            <a href="#contact" data-i18n="contact">Sobre mí</a>
-            <a href="#contact" data-i18n="contact">Contacto</a>
+        <div class="container nav-inner">
+          <a href="#inicio" class="brand" data-i18n="brand">CC / PORTAFOLIO</a>
+
+        <nav class="nav-links" aria-label="Navegación principal">
+          <a href="#inicio" data-i18n="nav_home">Inicio</a>
+          <a href="#proyectos" data-i18n="nav_work">Proyectos</a>
+          <a href="#sobre-mi" data-i18n="nav_about">Sobre mí</a>
+          <a href="#habilidades" data-i18n="nav_skills">Habilidades</a>
+          <a href="#contacto" data-i18n="nav_contact">Contacto</a>
         </nav>
-        <div class="lan switch">
-            <button id="es" class="active">ES</button>
-            <button id="en">EN</button>
+
+        <div class="lang-switcher" role="group" aria-label="Selector de idioma">
+          <button id="button" data-i18n="lang_es" class="active">ES</button>
+          <button id="button" data-i18n="lang_en">EN</button>
         </div>
+      </div>
     </header>
 
     <!-- Hero -->
   <section id="inicio" class="hero">
-    <p class="eyebrow" data-i18n="eyebrow">DESARROLLO / DISEÑO DE VIDEOJUEGOS</p>
-    <h1>CARLOS CAPILLA</h1>
-    <h2 data-i18n="role">Desarrollador de videojuegos</h2>
-    <p data-i18n="bio_short">
-      Diseño y desarrollo experiencias interactivas, desde mecánicas de gameplay hasta prototipos jugables.
-    </p>
-    <div class="hero-actions">
-      <a href="#proyectos" class="btn btn-primary" data-i18n="btn_work">Explorar proyectos</a>
-      <a href="#sobre-mi" class="btn btn-outline" data-i18n="btn_about">Sobre mí</a>
-    </div>
+    <div class="container hero-inner">
+      <p class="eyebrow" data-i18n="eyebrow">DESARROLLO / DISEÑO DE VIDEOJUEGOS</p>
+      <h1>CARLOS CAPILLA</h1>
+      <h2 data-i18n="role">Desarrollador de videojuegos</h2>
+      <p data-i18n="bio_short">
+        Diseño y desarrollo experiencias interactivas, desde mecánicas de gameplay hasta prototipos jugables.
+      </p>
+      <div class="hero-actions">
+        <a href="#proyectos" class="btn btn-primary" data-i18n="btn_work">Explorar proyectos</a>
+        <a href="#sobre-mi" class="btn btn-outline" data-i18n="btn_about">Descargar CV</a>
+      </div>
   </section>
 
   <!-- Sección de proyectos -->

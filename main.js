@@ -85,21 +85,30 @@ const translations = {
     }
 }; 
 
-const buttons = document.querySelectorAll(".lang-switch button");
+const langButtons = document.querySelectorAll(".lang-switch button");
 
 function setLanguage(lang) {
-    document.documentElement.lang = lang;
-    document.querySelectorAll("[data-i18n]").forEach((el) => {
-        const key = el.getAttribute("data-i18n");
-        if (translations[lang][key]) {
-            el.textContent = translations[lang][key];
-        }
-    });
-    buttons.forEach((btn) => {
-        btn.classList.toggle("active", btn.getAttribute("data-lang") === lang);
-    });
+    if (!translations[lang]) return;
+
+  document.documentElement.lang = lang;
+
+  document.querySelectorAll("[data-i18n]").forEach((el) => {
+    const key = el.getAttribute("data-i18n");
+    if (translations[lang][key]) {
+      el.textContent = translations[lang][key];
+    }
+  });
+
+  langButtons.forEach((btn) => {
+    btn.classList.toggle("active", btn.dataset.lang === lang);
+  });
 }
 
-buttons.forEach((btn) => {
-    btn.addEventListener("click", () => setLanguage(btn.dataset.lang));
+langButtons.forEach((btn) => {
+  btn.addEventListener("click", () => {
+    setLanguage(btn.dataset.lang);
+  });
 });
+
+// Arranca siempre en español con el botón ES marcado como activo
+setLanguage("es");
