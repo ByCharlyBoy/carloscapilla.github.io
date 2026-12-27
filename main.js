@@ -10,7 +10,7 @@ const translations = {
     role: "Desarrollador de videojuegos",
     bio_short: "Diseño y desarrollo experiencias interactivas, desde mecánicas de gameplay hasta prototipos jugables.",
     btn_work: "Explorar proyectos",
-    btn_about: "Sobre mí",
+    btn_about: "Descargar CV",
     sec_work: "01 / PROYECTOS SELECCIONADOS",
     work_title: "De ideas a experiencias.",
     work_subtitle: "Una selección de proyectos de gameplay, sistemas y colaboración.",
