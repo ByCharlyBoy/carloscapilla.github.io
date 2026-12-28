@@ -39,7 +39,18 @@ const translations = {
     sec_contact: "04 / CONTACTO",
     contact_title: "Hagamos algo que se pueda jugar.",
     contact_desc: "¿Tienes un proyecto en mente? Hablemos.",
-    contact_btn: "Contactar"
+    contact_btn: "Contactar", 
+
+    //Carrusel de habilidades  
+    skill_design_title: "Game Design",
+    skill_3d_title: "3D & Prototipado",
+    skill_3d: "Shapr3D · Blockout de niveles · Modelado básico · Prototipado rápido de mecánicas",
+    skill_qa_title: "QA & Testing",
+    skill_qa: "Pruebas funcionales · Reporte de bugs · Balance de mecánicas · Pruebas de usabilidad",
+    skill_soft_title: "Colaboración",
+    skill_soft: "Trabajo en equipo · Resolución de problemas · Comunicación técnica · Adaptabilidad",
+    skill_languages_title: "Idioma",
+    skill_languages: "Español (Nativo) · Inglés (Intermedio)",
 }, 
     en: {
     brand: "CC / PORTFOLIO",
@@ -81,9 +92,22 @@ const translations = {
     sec_contact: "04 / CONTACT",
     contact_title: "Let's make something playable.",
     contact_desc: "Have a project in mind? Let's talk.",
-    contact_btn: "Get in touch"
-    }
+    contact_btn: "Get in touch",
+
+    //Carrusel de habilidades  
+    skill_design_title: "Game Design",
+    skill_3d_title: "3D & Prototyping",
+    skill_3d: "Shapr3D · Level blockout · Basic modeling · Rapid mechanic prototyping",
+    skill_qa_title: "QA & Testing",
+    skill_qa: "Functional testing · Bug reporting · Mechanic balancing · Usability testing",
+    skill_soft_title: "Collaboration",
+    skill_soft: "Teamwork · Problem solving · Technical communication · Adaptability",
+    skill_languages_title: "Language",
+    skill_languages: " Spanish (Native) · English (Intermediate)",
+    }  
 }; 
+
+
 
 const langButtons = document.querySelectorAll(".lang-switch button");
 
@@ -112,3 +136,65 @@ langButtons.forEach((btn) => {
 
 // Arranca siempre en español con el botón ES marcado como activo
 setLanguage("es");
+
+/* Carrusel de habilidades */
+const skillsTrack = document.getElementById("skills-track");
+const prevBtn = document.getElementById("skills-prev");
+const nextBtn = document.getElementById("skills-next");
+const dotsContainer = document.getElementById("skills-dots");
+
+if (skillsTrack && prevBtn && nextBtn && dotsContainer) {
+  const cards = Array.from(skillsTrack.children);
+  let currentIndex = 0;
+
+  function getVisibleCount() {
+    if (window.innerWidth <= 640) return 1;
+    if (window.innerWidth <= 960) return 2;
+    return 3;
+  }
+
+  function getMaxIndex() {
+    return Math.max(0, cards.length - getVisibleCount());
+  }
+
+  function renderDots() {
+    const steps = getMaxIndex() + 1;
+    dotsContainer.innerHTML = "";
+    for (let i = 0; i < steps; i++) {
+      const dot = document.createElement("span");
+      dot.className = "carousel-dot" + (i === currentIndex ? " active" : "");
+      dotsContainer.appendChild(dot);
+    }
+  }
+
+  function updateCarousel() {
+    const maxIndex = getMaxIndex();
+    if (currentIndex > maxIndex) currentIndex = maxIndex;
+
+    const cardWidth = cards[0].getBoundingClientRect().width;
+    const gap = parseFloat(getComputedStyle(skillsTrack).gap) || 0;
+    skillsTrack.style.transform = `translateX(-${currentIndex * (cardWidth + gap)}px)`;
+
+    prevBtn.disabled = currentIndex === 0;
+    nextBtn.disabled = currentIndex >= maxIndex;
+    renderDots();
+  }
+
+  prevBtn.addEventListener("click", () => {
+    if (currentIndex > 0) {
+      currentIndex--;
+      updateCarousel();
+    }
+  });
+
+  nextBtn.addEventListener("click", () => {
+    if (currentIndex < getMaxIndex()) {
+      currentIndex++;
+      updateCarousel();
+    }
+  });
+
+  window.addEventListener("resize", updateCarousel);
+  updateCarousel();
+}
+

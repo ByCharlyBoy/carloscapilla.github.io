@@ -153,22 +153,75 @@
           <p class="eyebrow" data-i18n="sec_skills">03 / HABILIDADES</p>
           <h3 class="section-title" data-i18n="skills_title">Las herramientas detrás del juego.</h3>
 
-          <div class="skills-grid">
-            <div class="skill-card">
-              <h4>Game Design</h4>
-              <p data-i18n="skill_design">Gameplay Mechanics · Level Design · Puzzle Design · Game Systems · Prototyping</p>
-            </div>
-            <div class="skill-card">
-              <h4 data-i18n="skill_prog_title">Programación</h4>
-              <p data-i18n="skill_programming">Unity · Unreal Engine · Godot · C# · Blueprints · Documentación Técnica · HTML / CSS / JS</p>
-            </div>
-            <div class="skill-card">
-              <h4 data-i18n="skill_tools_title">Herramientas</h4>
-              <p data-i18n="skill_tools">Git · Trello · Jira · Google Sheets · Office · Canva</p>
-            </div>
+          <div class="skills-carousel"aria-label="Carrusel de habilidades">
+            <button
+              type="button"
+              class="carousel-btn"
+              id="skills-prev" 
+              aria-label="Habilidades anteriores"
+            >
+              &#8592; 
+            </button>
+
+            <div class="carousel-viewport">
+              <div class="carousel-track" id="skills-track">
+                <article class="skill-card"> 
+                  <h4 data-i18n="skill_prog_title">Programación</h4>
+                  <p data-i18n="skill_programming">
+                    Unity · Unreal Engine · Godot · C# · Blueprints · Documentación Técnica · HTML / CSS / JS
+                  </p>
+                </article>
+
+                <article class="skill-card">
+                  <h4 data-i18n="skill_design">Game Design</h4>
+                  <p data-i18n="skill_design">
+                    Gameplay Mechanics · Level Design · Puzzle Design · Game Systems · Prototyping
+                  </p>
+                </article>
+
+                <article class="skill-card">
+                  <h4 data-i18n="skill_tools_title">Herramientas</h4>
+                  <p data-i18n="skill_tools">
+                    Git · Trello · Jira · Google Sheets · Office · Canva
+                  </p>
+                </article>
+
+                <article class="skill-card">
+                  <h4 data-i18n="skill_3d_title">Diseño 3D</h4>
+                  <p data-i18n="skill_3d">
+                    Shapr3D · Blender · Photoshop · Illustrator
+                  </p>
+                </article>
+
+                <article class="skill-card">
+                  <h4 data-i18n="skill_soft_title">Habilidades Blandas</h4>
+                  <p data-i18n="skill_soft">
+                    Comunicación · Trabajo en equipo · Resolución de problemas · Adaptabilidad
+                  </p>
+                </article>
+
+                <article class="skill-card">
+                  <h4 data-i18n="skill_languages_title">Idiomas</h4>
+                  <p data-i18n="skill_languages">
+                    Español (Nativo) · Inglés (Intermedio)
+                  </p>
+                </article>
+              </div>    
           </div>
+
+          <button
+              type="button"
+              class="carousel-btn"
+              id="skills-next" 
+              aria-label="Habilidades siguientes"
+            >
+              &#8594; 
+            </button>
         </div>
-      </section>
+
+        <div class="carousel-dots" id="skills-dots" aria-label="true"></div>
+      </div>  
+    </section>  
 
   <!-- Contacto -->
     <section id="contacto" class="section">
@@ -194,3 +247,4 @@
     <script src="main.js"></script>
   </body>
 </html>
+
