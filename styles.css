@@ -21,7 +21,7 @@
    Cambia colores o fuentes aquí para actualizar todo el sitio de una vez.
    ========================================================================== */
 :root {
-  --bg: #101010;            /* Fondo principal */
+  --bg: #101010;            
   --bg-secondary: #191919;  /* Fondo de recuadros de proyecto */
   --surface: #1A1A1A;       /* Fondo de tarjetas y botones de flecha */
   --border: #262626;        /* Líneas divisorias y bordes sutiles */
@@ -231,7 +231,7 @@ a {
    06. SECCIÓN INICIO / HERO (#inicio)
    ========================================================================== */
 .hero {
-  padding: 7rem 0 6rem;
+  padding: 5.5rem 0 3.5rem;
 }
 
 .hero-inner {
@@ -277,16 +277,32 @@ a {
    07. ESTRUCTURA Y TÍTULOS GENERALES DE SECCIÓN
    ========================================================================== */
 .section {
-  padding: 5.5rem 0;
-  border-top: 1px solid var(--border);
+  padding: 3.5rem 0;
+  border-top: none;
 }
 
 .eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 1rem; 
   font-size: 0.72rem;
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--accent);
-  margin-bottom: 0.9rem;
+  margin-bottom: 1rem;
+}
+
+/* Línea punteada sutil que se extiende a la derecha del título de sección */
+.eyebrow::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  border-bottom: 1px dashed rgba(184, 233, 134, 0.25);
+}
+
+/* El Hero no necesita línea junto a su eyebrow */
+#inicio .eyebrow::after {
+  display: none;
 }
 
 .section-title {
@@ -338,6 +354,7 @@ a {
 .card-media {
   aspect-ratio: 16 / 9;
   background-color: var(--bg-secondary);
+  border: none;
   border: 1px solid var(--border);
   display: flex;
   flex-direction: column;
@@ -362,10 +379,10 @@ a {
 
 /* Textos debajo del recuadro */
 .card-body {
-  padding: 1.15rem 0 0;
+  padding: 1.15rem 1.65rem 1.55rem;
   display: flex;
   flex-direction: column;
-  gap: 0.35rem;
+  gap: 0.55rem; /*Mas espacio entre título y descripción*/
 }
 
 .tag {
@@ -383,13 +400,13 @@ a {
   font-size: 0.72rem;
   font-style: italic;
   color: var(--muted);
-  margin: 0.1rem 0 0.25rem;
+  margin: 0.1rem 0 0.35rem;
 }
 
 .card-desc {
   font-size: 0.92rem;
   color: var(--text-secondary);
-  line-height: 1.55;
+  line-height: 1.65;
 }
 
 .card-footer-note {
@@ -512,7 +529,7 @@ a {
   cursor: default;
 }
 
-/* Indicadores (puntitos) debajo del carrusel */
+/* Indicadores debajo del carrusel */
 .carousel-dots {
   display: flex;
   justify-content: center;
@@ -545,8 +562,57 @@ a {
   margin-inline: 0;
 }
 
-#contacto .hero-actions {
-  justify-content: flex-start;
+.contact-list {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid var(--border);
+}
+
+.contact-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding: 1.35rem 0.25rem;
+  border-bottom: 1px solid var(--border);
+  transition: border-color 0.2s ease, padding-left 0.2s ease;
+}
+
+.contact-label {
+  font-family: var(--font-heading);
+  font-size: clamp(1.1rem, 2vw, 1.35rem);
+  font-weight: 500;
+  color: var(--text-primary);
+  transition: color 0.2s ease;
+}
+
+.contact-meta {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--muted);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  transition: color 0.2s ease;
+}
+
+.contact-arrow {
+  display: inline-block;
+  transition: transform 0.2s ease;
+}
+
+.contact-row:hover {
+  border-bottom-color: var(--accent);
+  padding-left: 0.6rem;
+}
+
+.contact-row:hover .contact-label,
+.contact-row:hover .contact-meta {
+  color: var(--accent);
+}
+
+.contact-row:hover .contact-arrow {
+  transform: translateX(4px);
 }
 
 .footer {
@@ -562,14 +628,14 @@ a {
 /* ==========================================================================
    12. ADAPTABLE / RESPONSIVE (TABLET Y MÓVIL)
    ========================================================================== */
-/* Tablet: 2 tarjetas visibles en el carrusel */
+/* Tablet: 2 tarjetas visibles */
 @media (max-width: 960px) {
   .skill-card {
     flex: 0 0 calc((100% - var(--carousel-gap)) / 2);
   }
 }
 
-/* Tablet / móvil pequeño: 1 columna en proyectos, oculta links de nav */
+/* Tablet / móvil pequeño: 1 columna en proyectos*/
 @media (max-width: 860px) {
   .projects-grid {
     grid-template-columns: 1fr;
@@ -588,7 +654,7 @@ a {
   }
 }
 
-/* Móvil: 1 tarjeta visible en el carrusel y flechas compactas */
+/* Móvil*/
 @media (max-width: 640px) {
   .skills-carousel {
     gap: 0.6rem;

@@ -51,6 +51,10 @@ const translations = {
     skill_soft: "Trabajo en equipo · Resolución de problemas · Comunicación técnica · Adaptabilidad",
     skill_languages_title: "Idioma",
     skill_languages: "Español (Nativo) · Inglés (Intermedio)",
+
+    //Contacto
+    contact_email: "Correo electrónico",
+    contact_profile: "Ver perfil",
 }, 
     en: {
     brand: "CC / PORTFOLIO",
@@ -104,6 +108,10 @@ const translations = {
     skill_soft: "Teamwork · Problem solving · Technical communication · Adaptability",
     skill_languages_title: "Language",
     skill_languages: " Spanish (Native) · English (Intermediate)",
+
+    //Contact
+    contact_email: "Email",
+    contact_profile: "View profile",
     }  
 }; 
 
