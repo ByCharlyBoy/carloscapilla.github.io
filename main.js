@@ -1,5 +1,5 @@
 const translations = {
-    es: {
+  es: {
     brand: "CC / PORTAFOLIO",
     nav_home: "Inicio",
     nav_work: "Proyectos",
@@ -8,19 +8,23 @@ const translations = {
     nav_contact: "Contacto",
     eyebrow: "DESARROLLO / DISEÑO DE VIDEOJUEGOS",
     role: "Desarrollador de videojuegos",
-    bio_short: "Diseño y desarrollo experiencias interactivas, desde mecánicas de gameplay hasta prototipos jugables.",
+    bio_short:
+      "Diseño y desarrollo experiencias interactivas, desde mecánicas de gameplay hasta prototipos jugables.",
     btn_about: "Acerca de mí",
     btn_cv: "Descargar CV",
 
     sec_work: "01 / PROYECTOS SELECCIONADOS",
     work_title: "De ideas a experiencias.",
-    work_subtitle: "Una selección de proyectos de gameplay, sistemas y colaboración.",
+    work_subtitle:
+      "Una selección de proyectos de gameplay, sistemas y colaboración.",
     img_placeholder: "IMAGEN DEL PROYECTO / POR AÑADIR",
     link_placeholder: "Enlace del proyecto / por añadir",
     p1_meta: "Gameplay Design · Programación · Sistemas de combate",
-    p1_desc: "Diseño de gameplay y programación centrados en sistemas de combate.",
+    p1_desc:
+      "Diseño de gameplay y programación centrados en sistemas de combate.",
     p2_meta: "Gameplay Design · Programación · Sistemas de puzles",
-    p2_desc: "Diseño de gameplay y programación centrados en sistemas de puzles.",
+    p2_desc:
+      "Diseño de gameplay y programación centrados en sistemas de puzles.",
     p3_meta: "Puzzle Design · Implementación en gameplay",
     p3_desc: "Diseño de puzles e implementación de gameplay en Unreal Engine.",
     p4_meta: "Game Design · Programación · Iteración",
@@ -30,23 +34,29 @@ const translations = {
 
     sec_about: "02 / SOBRE MÍ",
     about_title: "Curiosidad por mejorar día con día",
-    about_desc: "Profesional con formación en desarrollo de proyectos tecnológicos y experiencia práctica en trabajo en equipo, resolución de problemas y atención a las necesidades de clientes y usuarios. Adaptable a distintas herramientas, procesos y entornos de trabajo; con gusto por brindar un servicio cercano y proactivo.",
-    
-    //Carrusel de habilidades  
+    about_desc:
+      "Profesional con formación en desarrollo de proyectos tecnológicos y experiencia práctica en trabajo en equipo, resolución de problemas y atención a las necesidades de clientes y usuarios. Adaptable a distintas herramientas, procesos y entornos de trabajo; con gusto por brindar un servicio cercano y proactivo.",
+
+    //Carrusel de habilidades
     sec_skills: "03 / HABILIDADES",
     skills_title: "Las herramientas detrás del juego.",
     skill_prog_title: "Programación",
-    skill_programming: "Unity · Unreal Engine · Godot · C# · Blueprints · Documentación Técnica · HTML / CSS / JS",
+    skill_programming:
+      "Unity · Unreal Engine · Godot · C# · Blueprints · Documentación Técnica · HTML / CSS / JS",
     skill_design_title: "Game Design",
-    skill_design: "Gameplay Mechanics · Level Design · Puzzle Design · Game Systems · Prototyping",
+    skill_design:
+      "Gameplay Mechanics · Level Design · Puzzle Design · Game Systems · Prototyping",
     skill_tools_title: "Herramientas",
     skill_tools: "Git · Trello · Jira · Google Sheets · Office · Canva",
     skill_3d_title: "3D & Prototipado",
-    skill_3d: "Shapr3D · Blockout de niveles · Modelado básico · Prototipado rápido de mecánicas",
+    skill_3d:
+      "Shapr3D · Blockout de niveles · Modelado básico · Prototipado rápido de mecánicas",
     skill_qa_title: "QA & Testing",
-    skill_qa: "Pruebas funcionales · Reporte de bugs · Balance de mecánicas · Pruebas de usabilidad",
+    skill_qa:
+      "Pruebas funcionales · Reporte de bugs · Balance de mecánicas · Pruebas de usabilidad",
     skill_soft_title: "Colaboración",
-    skill_soft: "Trabajo en equipo · Resolución de problemas · Comunicación técnica · Adaptabilidad",
+    skill_soft:
+      "Trabajo en equipo · Resolución de problemas · Comunicación técnica · Adaptabilidad",
     skill_languages_title: "Idioma",
     skill_languages: "Español (Nativo) · Inglés (Intermedio)",
 
@@ -54,11 +64,11 @@ const translations = {
     sec_contact: "04 / CONTACTO",
     contact_title: "Hagamos algo que se pueda jugar.",
     contact_desc: "¿Tienes un proyecto en mente? Hablemos.",
-    contact_btn: "Contactar", 
+    contact_btn: "Contactar",
     contact_email: "Correo electrónico",
     contact_profile: "Ver perfil",
-}, 
-    en: {
+  },
+  en: {
     brand: "CC / PORTFOLIO",
     nav_home: "Home",
     nav_work: "Projects",
@@ -67,13 +77,15 @@ const translations = {
     nav_contact: "Contact",
     eyebrow: "GAME DEVELOPMENT / DESIGN",
     role: "Game Developer",
-    bio_short: "I design and develop interactive experiences, from gameplay mechanics to playable prototypes.",
+    bio_short:
+      "I design and develop interactive experiences, from gameplay mechanics to playable prototypes.",
     btn_about: "About me",
     btn_cv: "Download CV",
-  
+
     sec_work: "01 / SELECTED PROJECTS",
     work_title: "From ideas to experiences.",
-    work_subtitle: "A selection of gameplay, systems, and collaborative projects.",
+    work_subtitle:
+      "A selection of gameplay, systems, and collaborative projects.",
     img_placeholder: "PROJECT IMAGE / TO BE ADDED",
     link_placeholder: "Project link / to be added",
     p1_meta: "Gameplay Design · Programming · Combat systems",
@@ -86,26 +98,32 @@ const translations = {
     p4_desc: "Different projects built across multiple Game Jams.",
     p5_meta: "Production · Direction · Development",
     p5_desc: "Projects I contribute to independently.",
-  
+
     sec_about: "02 / ABOUT ME",
     about_title: "Curiosity to improve every day",
-    about_desc: "Professional trained in technology project development with hands-on experience in teamwork, problem solving, and addressing client and user needs. Adaptable to different tools, processes, and work environments, focused on providing approachable and proactive support.",
- 
-    //Skills Carrusel 
+    about_desc:
+      "Professional trained in technology project development with hands-on experience in teamwork, problem solving, and addressing client and user needs. Adaptable to different tools, processes, and work environments, focused on providing approachable and proactive support.",
+
+    //Skills Carrusel
     sec_skills: "03 / SKILLS",
     skills_title: "The tools behind the game.",
     skill_prog_title: "Programming",
-    skill_programming: "Unity · Unreal Engine · Godot · C# · Blueprints · Technical Documentation · HTML / CSS / JS",
+    skill_programming:
+      "Unity · Unreal Engine · Godot · C# · Blueprints · Technical Documentation · HTML / CSS / JS",
     skill_tools_title: "Tools",
     skill_design_title: "Game Design",
-    skill_design: "Gameplay Mechanics · Level Design · Puzzle Design · Game Systems · Prototyping",
-    skill_tools: "Git · Trello · Jira · Google Sheets · Office · Canva", 
+    skill_design:
+      "Gameplay Mechanics · Level Design · Puzzle Design · Game Systems · Prototyping",
+    skill_tools: "Git · Trello · Jira · Google Sheets · Office · Canva",
     skill_3d_title: "3D & Prototyping",
-    skill_3d: "Shapr3D · Level blockout · Basic modeling · Rapid mechanic prototyping",
+    skill_3d:
+      "Shapr3D · Level blockout · Basic modeling · Rapid mechanic prototyping",
     skill_qa_title: "QA & Testing",
-    skill_qa: "Functional testing · Bug reporting · Mechanic balancing · Usability testing",
+    skill_qa:
+      "Functional testing · Bug reporting · Mechanic balancing · Usability testing",
     skill_soft_title: "Collaboration",
-    skill_soft: "Teamwork · Problem solving · Technical communication · Adaptability",
+    skill_soft:
+      "Teamwork · Problem solving · Technical communication · Adaptability",
     skill_languages_title: "Language",
     skill_languages: " Spanish (Native) · English (Intermediate)",
 
@@ -116,15 +134,14 @@ const translations = {
     contact_btn: "Get in touch",
     contact_email: "Email",
     contact_profile: "View profile",
-    }  
-}; 
-
+  },
+};
 
 /* Idioma */
 const langButtons = document.querySelectorAll(".lang-switch button");
 
 function setLanguage(lang) {
-    if (!translations[lang]) return;
+  if (!translations[lang]) return;
 
   document.documentElement.lang = lang;
 
@@ -146,7 +163,7 @@ langButtons.forEach((btn) => {
   });
 });
 
-// Arranca siempre en español 
+// Arranca siempre en español
 setLanguage("es");
 
 /* Carrusel de habilidades */
@@ -171,7 +188,8 @@ if (skillsTrack && prevBtn && nextBtn && dotsContainer) {
   }
 
   function renderDots() {
-    const activeReal = ((currentIndex - visibleCount) % totalReal + totalReal) % totalReal;
+    const activeReal =
+      (((currentIndex - visibleCount) % totalReal) + totalReal) % totalReal;
     dotsContainer.innerHTML = "";
     for (let i = 0; i < totalReal; i++) {
       const dot = document.createElement("span");
@@ -196,7 +214,9 @@ if (skillsTrack && prevBtn && nextBtn && dotsContainer) {
     visibleCount = getVisibleCount();
 
     // Limpia clones anteriores si cambió el tamaño de pantalla
-    skillsTrack.querySelectorAll("[data-clone='true']").forEach((el) => el.remove());
+    skillsTrack
+      .querySelectorAll("[data-clone='true']")
+      .forEach((el) => el.remove());
 
     // Clona las últimas tarjetas al inicio
     const tailClones = originalCards.slice(-visibleCount).map((card) => {
@@ -258,4 +278,3 @@ if (skillsTrack && prevBtn && nextBtn && dotsContainer) {
 
   buildCarousel();
 }
-
