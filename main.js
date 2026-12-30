@@ -166,9 +166,6 @@ langButtons.forEach((btn) => {
 // Arranca siempre en español
 setLanguage("es");
 
-/* Carrusel de habilidades — loop infinito fluido */
-const skillsTrack = document.getElementById("skills-track");
-
 /* Menú móvil (<= 860px) */
 const navToggle = document.getElementById("nav-toggle");
 const navLinks = document.getElementById("nav-links");
