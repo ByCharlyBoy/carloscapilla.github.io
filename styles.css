@@ -441,29 +441,15 @@ a {
 /* ==========================================================================
    10. SECCIÓN 03 — HABILIDADES / CARRUSEL (#habilidades)
    ========================================================================== */
-.skills-carousel {
-  --carousel-gap: 1.5rem;
-  display: flex;
-  align-items: center;
-  gap: 1rem;
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
   margin-top: 2.25rem;
 }
 
-.carousel-viewport {
-  flex: 1;
-  overflow: hidden;
-  padding-block: 0.25rem;
-}
-
-.carousel-track {
-  display: flex;
-  gap: var(--carousel-gap);
-  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
-  will-change: transform;
-}
-
 .skill-card {
-  flex: 0 0 calc((100% - 2 * var(--carousel-gap)) / 3); /* 3 visibles en escritorio */
   background-color: var(--surface);
   border: 1px solid var(--border);
   border-radius: 10px;
@@ -471,9 +457,7 @@ a {
   display: flex;
   flex-direction: column;
   justify-content: flex-start;
-  transition:
-    border-color 0.25s ease,
-    transform 0.25s ease;
+  transition: border-color 0.25s ease, transform 0.25s ease;
 }
 
 .skill-card:hover {
@@ -493,28 +477,8 @@ a {
   line-height: 1.65;
 }
 
-/* Flechas laterales del carrusel */
-.carousel-btn {
-  flex-shrink: 0;
-  width: 44px;
-  height: 44px;
-  border-radius: 50%;
-  border: 1px solid var(--border);
-  background-color: var(--surface);
-  color: var(--text-primary);
-  font-size: 1.2rem;
-  display: grid;
-  place-items: center;
-  cursor: pointer;
-  transition:
-    border-color 0.2s ease,
-    color 0.2s ease,
-    background-color 0.2s ease,
-    transform 0.15s ease,
-    opacity 0.2s ease;
-}
 
-.carousel-btn:hover:not(:disabled) {
+/*.carousel-btn:hover:not(:disabled) {
   border-color: var(--accent);
   color: #101010;
   background-color: var(--accent);
@@ -530,28 +494,10 @@ a {
   cursor: default;
 }
 
-/* Indicadores debajo del carrusel */
-.carousel-dots {
-  display: flex;
-  justify-content: center;
-  gap: 0.5rem;
-  margin-top: 1.5rem;
-}
-
-.carousel-dot {
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background-color: var(--border);
-  transition:
-    background-color 0.25s ease,
-    transform 0.25s ease;
-}
-
 .carousel-dot.active {
   background-color: var(--accent);
   transform: scale(1.25);
-}
+}*/
 
 /* ==========================================================================
    11. SECCIÓN 04 — CONTACTO (#contacto) Y FOOTER
@@ -639,9 +585,9 @@ a {
 }
 
 /* Tablet / móvil pequeño: 1 columna en proyectos*/
-@media (max-width: 860px) {
-  .projects-grid {
-    grid-template-columns: 1fr;
+@media (max-width: 960px) {
+  .skills-grid {
+    grid-template-columns: repeat(2, minimax(0,1fr));
   }
 
   .nav-links {
@@ -659,17 +605,7 @@ a {
 
 /* Móvil*/
 @media (max-width: 640px) {
-  .skills-carousel {
-    gap: 0.6rem;
-  }
-
-  .skill-card {
-    flex: 0 0 100%;
-  }
-
-  .carousel-btn {
-    width: 38px;
-    height: 38px;
-    font-size: 1rem;
+  .skills-grid {
+    grid-template-columns: 1fr;
   }
 }
