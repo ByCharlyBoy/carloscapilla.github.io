@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TerraMagic · Carlos Capilla</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css">
+  </head>
+
+  <body>
+    <header class="navbar">
+      <div class="container nav-inner">
+        <a href="index.html#inicio" class="brand" data-i18n="brand">CC / PORTAFOLIO</a>
+
+        <nav class="nav-links" id="nav-links" aria-label="Navegación principal">
+          <a href="index.html#inicio" data-i18n="nav_home">Inicio</a>
+          <a href="index.html#proyectos" data-i18n="nav_work">Proyectos</a>
+          <a href="index.html#sobre-mi" data-i18n="nav_about">Sobre mí</a>
+          <a href="index.html#habilidades" data-i18n="nav_skills">Habilidades</a>
+          <a href="index.html#contacto" data-i18n="nav_contact">Contacto</a>
+        </nav>
+
+        <div class="nav-controls">
+          <div class="lang-switch" role="group" aria-label="Selector de idioma">
+            <button type="button" data-lang="es" class="active">ES</button>
+            <button type="button" data-lang="en">EN</button>
+          </div>
+
+          <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-links">☰</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="section">
+        <div class="container">
+          <a href="index.html#proyectos" class="back-link" data-i18n="back_to_projects">← Volver a proyectos</a>
+
+          <p class="eyebrow">Unity · Proyecto destacado</p>
+          <h1 class="detail-title">TerraMagic</h1>
+          <p class="meta detail-meta" data-i18n="p1_meta">Gameplay Design · Programación · Sistemas de combate</p>
+
+          <!-- Imagen principal o video -->
+          <div class="detail-media-main">
+            <span class="card-placeholder" data-i18n="tm_main_media">IMAGEN PRINCIPAL O VIDEO / POR AÑADIR</span>
+          </div>
+
+          <!-- Galería secundaria -->
+          <div class="detail-gallery-3">
+            <div class="detail-thumb">
+              <span class="card-placeholder" data-i18n="tm_img_1">IMAGEN 01 / POR AÑADIR</span>
+            </div>
+            <div class="detail-thumb">
+              <span class="card-placeholder" data-i18n="tm_img_2">IMAGEN 02 / POR AÑADIR</span>
+            </div>
+            <div class="detail-thumb">
+              <span class="card-placeholder" data-i18n="tm_img_3">IMAGEN 03 / POR AÑADIR</span>
+            </div>
+          </div>
+
+          <!-- Sobre el juego -->
+          <div class="detail-block">
+            <h2 data-i18n="tm_about_title">Sobre el juego</h2>
+            <p class="detail-text" data-i18n="tm_about_body">
+              De qué trata, en 2 o 3 líneas. [Texto por añadir]
+            </p>
+          </div>
+
+          <!-- Antes y después -->
+          <div class="detail-block">
+            <h2 data-i18n="tm_ba_title">Antes y después</h2>
+            <div class="before-after-grid">
+              <div class="ba-card">
+                <div class="detail-thumb">
+                  <span class="card-placeholder" data-i18n="tm_before_img">IMAGEN ANTES / POR AÑADIR</span>
+                </div>
+                <p class="card-desc" data-i18n="tm_before_label">Antes — [descripción por añadir]</p>
+              </div>
+              <div class="ba-card">
+                <div class="detail-thumb">
+                  <span class="card-placeholder" data-i18n="tm_after_img">IMAGEN DESPUÉS / POR AÑADIR</span>
+                </div>
+                <p class="card-desc" data-i18n="tm_after_label">Después — [descripción por añadir]</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Mi participación y problema resuelto -->
+          <div class="detail-block">
+            <h2 data-i18n="tm_role_title">Mi participación</h2>
+            <p class="detail-text" data-i18n="tm_role_body">
+              Qué hice y qué problema resolví. [Texto por añadir]
+            </p>
+          </div>
+
+          <!-- Enlace al repositorio o juego + volver -->
+          <div class="hero-actions detail-actions">
+            <a href="#" class="btn btn-primary" data-i18n="tm_cta">Ver repositorio o juego</a>
+            <a href="index.html#proyectos" class="btn btn-outline" data-i18n="back_to_projects">← Volver a proyectos</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>&copy; 2026 Carlos Capilla · Desarrollador de Videojuegos · ByCharlyBoy</p>
+      </div>
+    </footer>
+
+    <script src="main.js"></script>
+  </body>
+</html>

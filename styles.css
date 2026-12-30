@@ -97,6 +97,11 @@ a {
   text-align: left;
 }
 
+.container-wide {
+  width: min(1360px, 100% - 2.5rem);
+  max-width: 1360px;
+}
+
 /* Elementos que usan tipografía monoespaciada (IBM Plex Mono) */
 .eyebrow,
 .tag,
@@ -353,10 +358,20 @@ a {
 /* ==========================================================================
    08. SECCIÓN 01 — PROYECTOS (#proyectos)
    ========================================================================== */
+.project-group {
+  margin-top: 3rem;
+}
+
 .projects-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 3rem 2rem;
+  gap: 1.5rem;
+}
+
+.projects-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
 }
 
 .card {
@@ -374,6 +389,22 @@ a {
 .card:hover {
   border-color: rgba(184, 233, 134, 0.45);
   transform: translateY(-3px);
+}
+
+.card-clickable {
+  cursor: pointer;
+}
+
+.card-clickable:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+  border-color: rgba(184, 233, 134, 0.65);
+}
+
+.card-clickable:hover .card-link,
+.card-clickable:focus-visible .card-link {
+  opacity: 0.85;
+  transform: translateX(3px);
 }
 
 /* Recuadro superior con número e indicador de imagen */
@@ -407,6 +438,7 @@ a {
   padding: 1.15rem 1.65rem 1.55rem;
   display: flex;
   flex-direction: column;
+  flex: 1;
   gap: 0.55rem; /*Mas espacio entre título y descripción*/
 }
 
@@ -441,6 +473,126 @@ a {
   text-decoration: underline;
   text-underline-offset: 4px;
   text-decoration-color: var(--muted);
+}
+
+/* Enlace "Ver proyecto →" y "Ver galería →" */
+.card-link {
+  margin-top: auto;
+  padding-top: 0.75rem;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--accent);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.card-link:hover {
+  opacity: 0.85;
+  transform: translateX(3px);
+}
+
+/* ==========================================================================
+   PÁGINA DE DETALLE DE PROYECTO (terramagic.html)
+   ========================================================================== */
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--accent);
+  margin-bottom: 1.5rem;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.back-link:hover {
+  opacity: 0.85;
+  transform: translateX(-3px);
+}
+
+.detail-title {
+  font-size: clamp(2.2rem, 5vw, 3.6rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  margin-bottom: 0.5rem;
+}
+
+.detail-meta {
+  margin-bottom: 2rem;
+}
+
+.detail-media-main {
+  aspect-ratio: 16 / 9;
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 1.25rem;
+}
+
+.detail-gallery-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+  margin-bottom: 3rem;
+}
+
+.detail-thumb {
+  aspect-ratio: 16 / 10;
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+  text-align: center;
+}
+
+.detail-block {
+  margin-bottom: 2.5rem;
+}
+
+.detail-block h2 {
+  font-size: 1.35rem;
+  color: var(--text-primary);
+  margin-bottom: 0.65rem;
+}
+
+.detail-text {
+  color: var(--text-secondary);
+  font-size: 1rem;
+  line-height: 1.7;
+  max-width: 72ch;
+}
+
+.before-after-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+.ba-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.detail-actions {
+  margin-top: 2.5rem;
+}
+
+.jam-entry {
+  padding-top: 2.5rem;
+  border-top: 1px solid var(--border);
+}
+
+.jam-entry .detail-gallery-3 {
+  margin-top: 1.25rem;
+  margin-bottom: 1.25rem;
 }
 
 /* ==========================================================================
@@ -581,7 +733,8 @@ a {
    ========================================================================== */
 /* Tablet: 2 tarjetas visibles */
 @media (max-width: 960px) {
-  .skill-card {
+  .projects-grid-3,
+  .projects-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
@@ -589,7 +742,7 @@ a {
 /* Tablet / móvil pequeño: 1 columna en proyectos*/
 @media (max-width: 860px) {
   .skills-grid {
-    grid-template-columns: repeat(2, minimax(0, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .nav-inner {
@@ -631,7 +784,11 @@ a {
 
 /* Móvil*/
 @media (max-width: 640px) {
-  .skills-grid {
+  .skills-grid, 
+  .projects-grid,
+  .projects-grid-3,
+  .detail-gallery-3,
+  .before-after-grid {
     grid-template-columns: 1fr;
   }
 }
