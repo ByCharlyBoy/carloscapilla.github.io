@@ -39,9 +39,10 @@ const translations = {
     cat_3d: "Diseño 3D",
     cat_other: "Otros proyectos",
     placeholder_tag: "Por añadir",
-    placeholder_title: "Proyecto en colaboración",
-    placeholder_meta: "Rol · Motor / Herramienta",
-    placeholder_desc: "Descripción breve del proyecto por añadir.",
+    placeholder_title: "Colaboraciones",
+    placeholder_meta: "Equipos · Proyectos · Voluntariado",
+    placeholder_desc:
+      "Proyectos en los que he aplicado mi conocimiento, adquirido experiencia y apoyado como voluntario.",
 
     sec_about: "02 / SOBRE MÍ",
     about_title: "Curiosidad por mejorar día con día",
@@ -84,8 +85,8 @@ const translations = {
     view_project: "Ver proyecto",
     view_gallery: "Ver galería",
     r3d_title: "Renders 3D",
-    r3d_meta: "Modelado · Renders",
-    r3d_desc: "Selección de piezas y renders en 3D. [Descripción por añadir]",
+    r3d_meta: "Modelado · Renders · Impresión 3D",
+    r3d_desc: "Selección de renders y modelos diseñados para impresión 3D.",
     back_to_projects: "← Volver a proyectos",
     tm_main_media: "IMAGEN PRINCIPAL O VIDEO / POR AÑADIR",
     tm_img_1: "IMAGEN 01 / POR AÑADIR",
@@ -116,6 +117,39 @@ const translations = {
     gj_p3_meta: "Rol: [Tu rol] · Fecha: [Mes Año / Edición]",
     gj_p3_desc: "Descripción breve del proyecto, mecánica principal y aprendizaje. [Texto por añadir]",
     gj_link: "Ver proyecto",
+    view_collabs: "Ver colaboraciones",
+    col_eyebrow: "COLABORACIONES · EXPERIENCIA",
+    col_title: "Colaboraciones",
+    col_intro:
+      "Proyectos en los que he aplicado mi conocimiento, adquirido experiencia y apoyado como voluntario.",
+    col_label_type: "Tipo de juego:",
+    col_label_role: "Rol:",
+    col_label_period: "Periodo:",
+    col_badge_volunteer: "Voluntariado",
+    col_img_placeholder: "IMAGEN / POR AÑADIR",
+    col_p1_title: "MyVoxelShop",
+    col_p1_type: "Tienda de figuras, personalización, estética voxel",
+    col_p1_period: "Actual",
+    col_p1_desc: "Descripción del proyecto MyVoxelShop. [Texto por añadir]",
+    col_p2_title: "Proyecto por anunciarse",
+    col_p2_role: "Lead Game Designer",
+    col_p2_type: "Dark comedy, sci-fi, horror",
+    col_p2_period: "Actual",
+    col_p2_desc: "Descripción del proyecto por anunciarse. [Texto por añadir]",
+    col_p3_title: "Don't Peek Out",
+    col_p3_role: "Programador de gameplay y sistemas de redes",
+    col_p3_period: "Noviembre de 2025 a agosto de 2026",
+    col_p3_desc: "Descripción de mi participación en Don't Peek Out. [Texto por añadir]",
+    col_p4_title: "Jungle Pixel Studio",
+    col_p4_role: "Level Designer",
+    col_p4_period: "27 de octubre al 28 de noviembre de 2025",
+    col_p4_desc: "Descripción de mi apoyo como voluntario en Jungle Pixel Studio. [Texto por añadir]",
+    gal_eyebrow: "DISEÑO 3D · GALERÍA",
+    gal_title: "Renders 3D",
+    gal_subtitle:
+      "Renders y modelos para impresión 3D. Selecciona cualquier imagen para verla en grande.",
+    gal_placeholder: "RENDER / POR AÑADIR",
+    gal_close: "Cerrar visor",
   },
   en: {
     brand: "CC / PORTFOLIO",
@@ -155,9 +189,10 @@ const translations = {
     cat_3d: "3D Design",
     cat_other: "Other projects",
     placeholder_tag: "To be added",
-    placeholder_title: "Collaborative project",
-    placeholder_meta: "Role · Engine / Tool",
-    placeholder_desc: "Brief project description to be added.",
+    placeholder_title: "Collaborations",
+    placeholder_meta: "Teams · Projects · Volunteering",
+    placeholder_desc:
+      "Projects where I have applied my knowledge, gained experience, and supported as a volunteer.",
 
     sec_about: "02 / ABOUT ME",
     about_title: "Curiosity to improve every day",
@@ -200,8 +235,8 @@ const translations = {
     view_project: "View project",
     view_gallery: "View gallery",
     r3d_title: "3D Renders",
-    r3d_meta: "Modeling · Renders",
-    r3d_desc: "Selection of 3D pieces and renders. [Description to be added]",
+    r3d_meta: "Modeling · Renders · 3D Printing",
+    r3d_desc: "Selection of renders and models designed for 3D printing.",
     back_to_projects: "← Back to projects",
     tm_main_media: "MAIN IMAGE OR VIDEO / TO BE ADDED",
     tm_img_1: "IMAGE 01 / TO BE ADDED",
@@ -232,9 +267,218 @@ const translations = {
     gj_p3_meta: "Role: [Your role] · Date: [Month Year / Edition]",
     gj_p3_desc: "Brief project description, core mechanic, and key takeaway. [Text to be added]",
     gj_link: "View project",
+    view_collabs: "View collaborations",
+    col_eyebrow: "COLLABORATIONS · EXPERIENCE",
+    col_title: "Collaborations",
+    col_intro:
+      "Projects where I have applied my knowledge, gained experience, and supported as a volunteer.",
+    col_label_type: "Game type:",
+    col_label_role: "Role:",
+    col_label_period: "Period:",
+    col_badge_volunteer: "Volunteer",
+    col_img_placeholder: "IMAGE / TO BE ADDED",
+    col_p1_title: "MyVoxelShop",
+    col_p1_type: "Figure shop, customization, voxel aesthetic",
+    col_p1_period: "Ongoing",
+    col_p1_desc: "Project description for MyVoxelShop. [Text to be added]",
+    col_p2_title: "Unannounced Project",
+    col_p2_role: "Lead Game Designer",
+    col_p2_type: "Dark comedy, sci-fi, horror",
+    col_p2_period: "Ongoing",
+    col_p2_desc: "Description for the unannounced project. [Text to be added]",
+    col_p3_title: "Don't Peek Out",
+    col_p3_role: "Gameplay and networking systems programmer",
+    col_p3_period: "November 2025 to August 2026",
+    col_p3_desc: "Description of my contribution to Don't Peek Out. [Text to be added]",
+    col_p4_title: "Jungle Pixel Studio",
+    col_p4_role: "Level Designer",
+    col_p4_period: "October 27 to November 28, 2025",
+    col_p4_desc: "Description of my volunteer work at Jungle Pixel Studio. [Text to be added]",
+    gal_eyebrow: "3D DESIGN · GALLERY",
+    gal_title: "3D Renders",
+    gal_subtitle:
+      "Renders and models for 3D printing. Select any image to view it larger.",
+    gal_placeholder: "RENDER / TO BE ADDED",
+    gal_close: "Close viewer",
 
   },
 };
+
+// Lista de renders y modelos 3D (carpeta renders/).
+// Para agregar uno nuevo, añade un objeto con:
+//   file: "mi-render.png" (dentro de renders/), name: { es, en }, desc: { es, en }
+const rendersList = [
+  {
+    file: "",
+    name: { es: "Render 01 [Por añadir]", en: "Render 01 [To be added]" },
+    desc: {
+      es: "Descripción breve de la pieza o modelo para impresión 3D.",
+      en: "Brief description of the piece or 3D print model.",
+    },
+  },
+  {
+    file: "",
+    name: { es: "Render 02 [Por añadir]", en: "Render 02 [To be added]" },
+    desc: {
+      es: "Descripción breve de la pieza o modelo para impresión 3D.",
+      en: "Brief description of the piece or 3D print model.",
+    },
+  },
+  {
+    file: "",
+    name: { es: "Render 03 [Por añadir]", en: "Render 03 [To be added]" },
+    desc: {
+      es: "Descripción breve de la pieza o modelo para impresión 3D.",
+      en: "Brief description of the piece or 3D print model.",
+    },
+  },
+  {
+    file: "",
+    name: { es: "Render 04 [Por añadir]", en: "Render 04 [To be added]" },
+    desc: {
+      es: "Descripción breve de la pieza o modelo para impresión 3D.",
+      en: "Brief description of the piece or 3D print model.",
+    },
+  },
+  {
+    file: "",
+    name: { es: "Render 05 [Por añadir]", en: "Render 05 [To be added]" },
+    desc: {
+      es: "Descripción breve de la pieza o modelo para impresión 3D.",
+      en: "Brief description of the piece or 3D print model.",
+    },
+  },
+  {
+    file: "",
+    name: { es: "Render 06 [Por añadir]", en: "Render 06 [To be added]" },
+    desc: {
+      es: "Descripción breve de la pieza o modelo para impresión 3D.",
+      en: "Brief description of the piece or 3D print model.",
+    },
+  },
+];
+
+let currentLang = "es";
+let activeLightboxIndex = null;
+let lastGalleryTrigger = null;
+
+function createRenderMedia(item, lang, isLightbox) {
+  const container = document.createElement("div");
+  container.className = isLightbox ? "lightbox-media" : "gallery-media";
+
+  const showPlaceholder = () => {
+    container.innerHTML = "";
+    const span = document.createElement("span");
+    span.className = "card-placeholder";
+    span.textContent = translations[lang].gal_placeholder;
+    container.appendChild(span);
+  };
+
+  if (item.file) {
+    const img = document.createElement("img");
+    img.src = `renders/${item.file}`;
+    img.alt = item.name[lang];
+    if (!isLightbox) img.loading = "lazy";
+    img.addEventListener("error", showPlaceholder);
+    container.appendChild(img);
+  } else {
+    showPlaceholder();
+  }
+
+  return container;
+}
+
+function renderGallery(lang) {
+  const grid = document.getElementById("gallery-grid");
+  if (!grid) return;
+
+  grid.innerHTML = "";
+
+  rendersList.forEach((item, index) => {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "gallery-card";
+    btn.setAttribute("aria-label", item.name[lang]);
+
+    const media = createRenderMedia(item, lang, false);
+
+    const body = document.createElement("div");
+    body.className = "gallery-body";
+
+    const title = document.createElement("h3");
+    title.textContent = item.name[lang];
+
+    const desc = document.createElement("p");
+    desc.textContent = item.desc[lang];
+
+    body.appendChild(title);
+    body.appendChild(desc);
+    btn.appendChild(media);
+    btn.appendChild(body);
+
+    btn.addEventListener("click", () => openLightbox(index, btn));
+    grid.appendChild(btn);
+  });
+}
+
+function openLightbox(index, triggerEl) {
+  const lightbox = document.getElementById("lightbox");
+  const content = document.getElementById("lightbox-content");
+  const closeBtn = document.getElementById("lightbox-close");
+  if (!lightbox || !content) return;
+
+  activeLightboxIndex = index;
+  lastGalleryTrigger = triggerEl || null;
+
+  updateLightboxContent();
+  lightbox.hidden = false;
+  document.body.style.overflow = "hidden";
+  if (closeBtn) closeBtn.focus();
+}
+
+function updateLightboxContent() {
+  const content = document.getElementById("lightbox-content");
+  const closeBtn = document.getElementById("lightbox-close");
+  if (!content || activeLightboxIndex === null) return;
+
+  const item = rendersList[activeLightboxIndex];
+  if (!item) return;
+
+  content.innerHTML = "";
+  content.appendChild(createRenderMedia(item, currentLang, true));
+
+  const caption = document.createElement("div");
+  caption.className = "lightbox-caption";
+
+  const title = document.createElement("h3");
+  title.id = "lightbox-title";
+  title.textContent = item.name[currentLang];
+
+  const desc = document.createElement("p");
+  desc.textContent = item.desc[currentLang];
+
+  caption.appendChild(title);
+  caption.appendChild(desc);
+  content.appendChild(caption);
+
+  if (closeBtn) {
+    closeBtn.setAttribute("aria-label", translations[currentLang].gal_close);
+  }
+}
+
+function closeLightbox() {
+  const lightbox = document.getElementById("lightbox");
+  if (!lightbox || lightbox.hidden) return;
+
+  lightbox.hidden = true;
+  document.body.style.overflow = "";
+  activeLightboxIndex = null;
+
+  if (lastGalleryTrigger) {
+    lastGalleryTrigger.focus();
+    lastGalleryTrigger = null;
+  }
+}
 
 /* Idioma */
 const langButtons = document.querySelectorAll(".lang-switch button");
@@ -242,6 +486,7 @@ const langButtons = document.querySelectorAll(".lang-switch button");
 function setLanguage(lang) {
   if (!translations[lang]) return;
 
+  currentLang = lang;
   document.documentElement.lang = lang;
 
   document.querySelectorAll("[data-i18n]").forEach((el) => {
@@ -254,6 +499,11 @@ function setLanguage(lang) {
   langButtons.forEach((btn) => {
     btn.classList.toggle("active", btn.dataset.lang === lang);
   });
+
+  renderGallery(lang);
+  if (activeLightboxIndex !== null) {
+    updateLightboxContent();
+  }
 }
 
 langButtons.forEach((btn) => {
@@ -261,6 +511,22 @@ langButtons.forEach((btn) => {
     setLanguage(btn.dataset.lang);
   });
 });
+
+// Eventos del visor Lightbox (galería)
+const lightboxEl = document.getElementById("lightbox");
+const lightboxCloseBtn = document.getElementById("lightbox-close");
+
+if (lightboxEl && lightboxCloseBtn) {
+  lightboxCloseBtn.addEventListener("click", closeLightbox);
+  lightboxEl.addEventListener("click", (e) => {
+    if (e.target === lightboxEl) closeLightbox();
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && !lightboxEl.hidden) {
+      closeLightbox();
+    }
+  });
+}
 
 // Arranca siempre en español
 setLanguage("es");

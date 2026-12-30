@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Renders 3D · Carlos Capilla</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css">
+  </head>
+
+  <body>
+    <header class="navbar">
+      <div class="container nav-inner">
+        <a href="index.html#inicio" class="brand" data-i18n="brand">CC / PORTAFOLIO</a>
+
+        <nav class="nav-links" id="nav-links" aria-label="Navegación principal">
+          <a href="index.html#inicio" data-i18n="nav_home">Inicio</a>
+          <a href="index.html#proyectos" data-i18n="nav_work">Proyectos</a>
+          <a href="index.html#sobre-mi" data-i18n="nav_about">Sobre mí</a>
+          <a href="index.html#habilidades" data-i18n="nav_skills">Habilidades</a>
+          <a href="index.html#contacto" data-i18n="nav_contact">Contacto</a>
+        </nav>
+
+        <div class="nav-controls">
+          <div class="lang-switch" role="group" aria-label="Selector de idioma">
+            <button type="button" data-lang="es" class="active">ES</button>
+            <button type="button" data-lang="en">EN</button>
+          </div>
+
+          <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-links">☰</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="section">
+        <div class="container">
+          <a href="index.html#proyectos" class="back-link" data-i18n="back_to_projects">← Volver a proyectos</a>
+
+          <p class="eyebrow" data-i18n="gal_eyebrow">DISEÑO 3D · GALERÍA</p>
+          <h1 class="detail-title" data-i18n="gal_title">Renders 3D</h1>
+          <p class="detail-text detail-meta" data-i18n="gal_subtitle">
+            Renders y modelos para impresión 3D. Selecciona cualquier imagen para verla en grande.
+          </p>
+
+          <!-- Cuadrícula generada dinámicamente desde rendersList en main.js -->
+          <div class="gallery-grid" id="gallery-grid"></div>
+
+          <div class="hero-actions detail-actions">
+            <a href="index.html#proyectos" class="btn btn-outline" data-i18n="back_to_projects">← Volver a proyectos</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Visor en grande (Lightbox) -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+      <div class="lightbox-dialog">
+        <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Cerrar visor">✕</button>
+        <div id="lightbox-content"></div>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <div class="container">
+        <p>&copy; 2026 Carlos Capilla · Desarrollador de Videojuegos · ByCharlyBoy</p>
+      </div>
+    </footer>
+
+    <script src="main.js"></script>
+  </body>
+</html>
