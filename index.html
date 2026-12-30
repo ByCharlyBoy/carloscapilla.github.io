@@ -19,7 +19,7 @@
       <div class="container nav-inner">
         <a href="#inicio" class="brand" data-i18n="brand">CC / PORTAFOLIO</a>
 
-        <nav class="nav-links" aria-label="Navegación principal">
+        <nav class="nav-links" id="nav-links" aria-label="Navegación principal">
           <a href="#inicio" data-i18n="nav_home">Inicio</a>
           <a href="#proyectos" data-i18n="nav_work">Proyectos</a>
           <a href="#sobre-mi" data-i18n="nav_about">Sobre mí</a>
@@ -27,9 +27,13 @@
           <a href="#contacto" data-i18n="nav_contact">Contacto</a>
         </nav>
 
-        <div class="lang-switch" role="group" aria-label="Selector de idioma">
-          <button type="button" data-lang="es" class="active">ES</button>
-          <button type="button" data-lang="en">EN</button>
+        <div class="nav-controls"> 
+          <div class="lang-switch" role="group" aria-label="Selector de idioma">
+            <button type="button" data-lang="es" class="active">ES</button>
+            <button type="button" data-lang="en">EN</button>
+          </div>
+          
+          <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-links">☰</button>
         </div>
       </div>
     </header>

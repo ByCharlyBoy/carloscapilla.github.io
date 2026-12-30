@@ -168,3 +168,32 @@ setLanguage("es");
 
 /* Carrusel de habilidades — loop infinito fluido */
 const skillsTrack = document.getElementById("skills-track");
+
+/* Menú móvil (<= 860px) */
+const navToggle = document.getElementById("nav-toggle");
+const navLinks = document.getElementById("nav-links");
+
+if (navToggle && navLinks) {
+  function setMenuOpen(isOpen) {
+    navLinks.classList.toggle("open", isOpen);
+    navToggle.setAttribute("aria-expanded", String(isOpen));
+    navToggle.setAttribute("aria-label", isOpen ? "Cerrar menú" : "Abrir menú");
+    navToggle.textContent = isOpen ? "✕" : "☰";
+  }
+
+  navToggle.addEventListener("click", () => {
+    const isOpen = navToggle.getAttribute("aria-expanded") === "true";
+    setMenuOpen(!isOpen);
+  });
+
+  navLinks.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", () => setMenuOpen(false));
+  });
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && navLinks.classList.contains("open")) {
+      setMenuOpen(false);
+      navToggle.focus();
+    }
+  });
+}
