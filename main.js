@@ -6,8 +6,8 @@ const translations = {
     nav_about: "Sobre mí",
     nav_skills: "Habilidades",
     nav_contact: "Contacto",
-    eyebrow: "DESARROLLO / DISEÑO DE VIDEOJUEGOS",
-    role: "Desarrollador de videojuegos",
+    eyebrow: "DESARROLLO / DISEÑO / VIDEOJUEGOS",
+    role: "Desarrollador de experiencias",
     bio_short:
       "Diseño y desarrollo experiencias interactivas, desde mecánicas de gameplay hasta prototipos jugables.",
     btn_about: "Acerca de mí",
@@ -150,6 +150,20 @@ const translations = {
       "Renders y modelos para impresión 3D. Selecciona cualquier imagen para verla en grande.",
     gal_placeholder: "RENDER / POR AÑADIR",
     gal_close: "Cerrar visor",
+    aria_nav: "Navegación principal",
+    aria_lang_switch: "Selector de idioma",
+    aria_menu_open: "Abrir menú",
+    aria_menu_close: "Cerrar menú",
+    aria_tm_card: "TerraMagic — Ver proyecto",
+    aria_collab_card: "Colaboraciones — Ver colaboraciones",
+    aria_gj_card: "Game Jam's Projects — Ver más",
+    aria_gal_card: "Renders 3D — Ver galería",
+    page_title_home: "Carlos Capilla · Desarrollador de experiencias",
+    page_title_tm: "TerraMagic · Carlos Capilla",
+    page_title_gj: "Game Jams · Carlos Capilla",
+    page_title_col: "Colaboraciones · Carlos Capilla",
+    page_title_gal: "Renders 3D · Carlos Capilla",
+    tm_eyebrow: "Unity · Proyecto destacado",
   },
   en: {
     brand: "CC / PORTFOLIO",
@@ -158,8 +172,8 @@ const translations = {
     nav_about: "About",
     nav_skills: "Skills",
     nav_contact: "Contact",
-    eyebrow: "GAME DEVELOPMENT / DESIGN",
-    role: "Game Developer",
+    eyebrow: "DEVELOPMENT / DESIGN / VIDEOGAMES",
+    role: "Experience Developer",
     bio_short:
       "I design and develop interactive experiences, from gameplay mechanics to playable prototypes.",
     btn_about: "About me",
@@ -300,6 +314,20 @@ const translations = {
       "Renders and models for 3D printing. Select any image to view it larger.",
     gal_placeholder: "RENDER / TO BE ADDED",
     gal_close: "Close viewer",
+    aria_nav: "Main navigation",
+    aria_lang_switch: "Language selector",
+    aria_menu_open: "Open menu",
+    aria_menu_close: "Close menu",
+    aria_tm_card: "TerraMagic — View project",
+    aria_collab_card: "Collaborations — View collaborations",
+    aria_gj_card: "Game Jam's Projects — View more",
+    aria_gal_card: "3D Renders — View gallery",
+    page_title_home: "Carlos Capilla · Experience Developer",
+    page_title_tm: "TerraMagic · Carlos Capilla",
+    page_title_gj: "Game Jams · Carlos Capilla",
+    page_title_col: "Collaborations · Carlos Capilla",
+    page_title_gal: "3D Renders · Carlos Capilla",
+    tm_eyebrow: "Unity · Featured project",
 
   },
 };
@@ -480,25 +508,71 @@ function closeLightbox() {
   }
 }
 
-/* Idioma */
+/* Idioma compartido y persistente en todas las páginas */
+const LANG_STORAGE_KEY = "portfolio_lang";
 const langButtons = document.querySelectorAll(".lang-switch button");
 
-function setLanguage(lang) {
-  if (!translations[lang]) return;
+function getSavedLanguage() {
+  try {
+    const saved = localStorage.getItem(LANG_STORAGE_KEY);
+    return saved && translations[saved] ? saved : "es";
+  } catch {
+    return "es";
+  }
+}
+
+function saveLanguage(lang) {
+  try {
+    localStorage.setItem(LANG_STORAGE_KEY, lang);
+  } catch {
+    // Ignorar si localStorage no está disponible (p. ej. modo privado estricto)
+  }
+}
+
+function updateNavToggleLabel() {
+  const toggle = document.getElementById("nav-toggle");
+  if (!toggle) return;
+  const isOpen = toggle.getAttribute("aria-expanded") === "true";
+  const labelKey = isOpen ? "aria_menu_close" : "aria_menu_open";
+  toggle.setAttribute("aria-label", translations[currentLang][labelKey]);
+}
+
+function setLanguage(lang, { persist = false } = {}) {
+  if (!translations[lang]) lang = "es";
 
   currentLang = lang;
   document.documentElement.lang = lang;
 
+  if (persist) {
+    saveLanguage(lang);
+  }
+
   document.querySelectorAll("[data-i18n]").forEach((el) => {
     const key = el.getAttribute("data-i18n");
+    const value = translations[lang][key];
+    if (value) {
+      if (el.tagName === "TITLE") {
+        document.title = value;
+      } else {
+        el.textContent = value;
+      }
+    }
+  });
+
+  document.querySelectorAll("[data-i18n-aria-label]").forEach((el) => {
+    const key = el.getAttribute("data-i18n-aria-label");
     if (translations[lang][key]) {
-      el.textContent = translations[lang][key];
+      el.setAttribute("aria-label", translations[lang][key]);
     }
   });
 
   langButtons.forEach((btn) => {
-    btn.classList.toggle("active", btn.dataset.lang === lang);
+    const isActive = btn.dataset.lang === lang;
+    btn.classList.toggle("active", isActive);
+    btn.setAttribute("aria-pressed", String(isActive));
   });
+
+  updateNavToggleLabel();
 
   renderGallery(lang);
   if (activeLightboxIndex !== null) {
@@ -508,7 +582,7 @@ function setLanguage(lang) {
 
 langButtons.forEach((btn) => {
   btn.addEventListener("click", () => {
-    setLanguage(btn.dataset.lang);
+    setLanguage(btn.dataset.lang, { persist: true });
   });
 });
 
@@ -528,8 +602,20 @@ if (lightboxEl && lightboxCloseBtn) {
   });
 }
 
-// Arranca siempre en español
-setLanguage("es");
+// Aplicar idioma guardado al cargar (o español por defecto)
+setLanguage(getSavedLanguage());
+
+// Reaplicar al volver con el botón "Atrás/Adelante" (bfcache)
+window.addEventListener("pageshow", () => {
+  setLanguage(getSavedLanguage());
+});
+
+// Sincronizar si cambia el idioma en otra pestaña
+window.addEventListener("storage", (e) => {
+  if (e.key === LANG_STORAGE_KEY) {
+    setLanguage(getSavedLanguage());
+  }
+});
 
 /* Menú móvil (<= 860px) */
 const navToggle = document.getElementById("nav-toggle");
@@ -539,7 +625,7 @@ if (navToggle && navLinks) {
   function setMenuOpen(isOpen) {
     navLinks.classList.toggle("open", isOpen);
     navToggle.setAttribute("aria-expanded", String(isOpen));
-    navToggle.setAttribute("aria-label", isOpen ? "Cerrar menú" : "Abrir menú");
+    updateNavToggleLabel();
     navToggle.textContent = isOpen ? "✕" : "☰";
   }
 
